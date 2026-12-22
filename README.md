@@ -30,6 +30,7 @@ Xray и AWG Клиент для Android: DNS и VPN. С которым разб�
 
 - Канал: [t.me/gemfloppe](https://t.me/gemfloppe)
 - Бот для жалоб и предложений: [@gemfloppe_bot](https://t.me/gemfloppe_bot)
+- Электронная почта: gemfloppe@proton.me
 
 ## Оговорки
 
